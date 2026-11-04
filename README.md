@@ -13,6 +13,26 @@ The website was developed to establish a digital presence for the architecture s
 
 The implementation focuses on responsive interfaces, usability, and connecting the frontend experience with reliable backend services.
 
+## Project Preview
+
+A visual overview of the responsive interface, architectural portfolio, and contact experience.
+
+### Desktop Experience
+
+![Von Riegen Arquitectos — Desktop Homepage](docs/screenshots/hero-desktop.webp)
+
+### Mobile Experience
+
+<img src="docs/screenshots/hero-mobile.png" alt="Von Riegen Arquitectos — Mobile Architecture Page" width="170" />
+
+### Architectural Projects
+
+![Von Riegen Arquitectos — Architectural Projects](docs/screenshots/projects.webp)
+
+### Contact Experience
+
+![Von Riegen Arquitectos — Contact Form](docs/screenshots/contact.webp)
+
 ## Key Features
 
 - Responsive layouts for desktop and mobile devices.
